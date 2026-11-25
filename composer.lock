@@ -3673,16 +3673,16 @@
         },
         {
             "name": "silverstripe/framework",
-            "version": "6.3.8",
+            "version": "6.3.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/silverstripe-framework.git",
-                "reference": "f9d81f830393f7a85547a03627533bf977e9829d"
+                "reference": "3c49e768255d7afd02a8a226f0a17506d94f1e3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/silverstripe-framework/zipball/f9d81f830393f7a85547a03627533bf977e9829d",
-                "reference": "f9d81f830393f7a85547a03627533bf977e9829d",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-framework/zipball/3c49e768255d7afd02a8a226f0a17506d94f1e3e",
+                "reference": "3c49e768255d7afd02a8a226f0a17506d94f1e3e",
                 "shasum": ""
             },
             "require": {
@@ -3817,9 +3817,9 @@
             ],
             "support": {
                 "issues": "https://github.com/silverstripe/silverstripe-framework/issues",
-                "source": "https://github.com/silverstripe/silverstripe-framework/tree/6.3.8"
+                "source": "https://github.com/silverstripe/silverstripe-framework/tree/6.3.10"
             },
-            "time": "2026-11-17T22:39:16+00:00"
+            "time": "2026-11-23T21:14:03+00:00"
         },
         {
             "name": "silverstripe/htmleditor-tinymce",
@@ -4447,16 +4447,16 @@
         },
         {
             "name": "silverstripe/template-engine",
-            "version": "1.0.2",
+            "version": "1.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/silverstripe-template-engine.git",
-                "reference": "78f73328bf4f51952ef8c8b26069ff93c5839b62"
+                "reference": "72915544dc4d81b463556ef8d83c4843398346e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/silverstripe-template-engine/zipball/78f73328bf4f51952ef8c8b26069ff93c5839b62",
-                "reference": "78f73328bf4f51952ef8c8b26069ff93c5839b62",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-template-engine/zipball/72915544dc4d81b463556ef8d83c4843398346e2",
+                "reference": "72915544dc4d81b463556ef8d83c4843398346e2",
                 "shasum": ""
             },
             "require": {
@@ -4493,9 +4493,9 @@
             "description": "Template engine for rendering templates in Silverstripe CMS projects",
             "support": {
                 "issues": "https://github.com/silverstripe/silverstripe-template-engine/issues",
-                "source": "https://github.com/silverstripe/silverstripe-template-engine/tree/1.0.2"
+                "source": "https://github.com/silverstripe/silverstripe-template-engine/tree/1.0.3"
             },
-            "time": "2026-10-29T20:22:52+00:00"
+            "time": "2026-11-23T21:07:53+00:00"
         },
         {
             "name": "silverstripe/vendor-plugin",
