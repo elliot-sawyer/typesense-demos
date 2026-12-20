@@ -52,7 +52,7 @@ class BootswatchDownloader extends BuildTask
         foreach($this->config()->get('bootswatch_themes') as $theme => $name) {
             $client = new Client();
             if($theme == 'default') {
-                $url = 'https://bootswatch.com/_vendor/bootstrap/dist/css/bootstrap.min.css';
+                $url = 'https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css';
             } else {
                 $url = sprintf("https://bootswatch.com/5/%s/bootstrap.min.css", $theme);
             }
